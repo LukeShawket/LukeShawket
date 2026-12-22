@@ -3,10 +3,17 @@
 # Hi, Welcome!
 
 ### Current Project
-[![easy-prep](https://img.shields.io/badge/easy--prep-Query_messy_files_with_SQL,_export_clean_data-007ACC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LukeShawket/easy-prep)
+[![easy-prep](https://img.shields.io/badge/easy--prep-Turn_Python_scripts_into_tools_your_team_can_click-007ACC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LukeShawket/easy-prep)
 
-A free desktop app that turns a folder of CSV, Excel, JSON and Parquet files into one database.<br/>
-Filter, edit, join and clean your data, then add your own tools as Python plugins. Everything stays on your computer.
+**Write one small Python class. Easy Prep builds the form, runs it on your data and shows the result.**<br/>
+No interface code: save the file in a folder, and your script is a button in a desktop app.
+
+<a href="https://github.com/LukeShawket/easy-prep#write-a-plugin"><img width="720" alt="A custom Mask Emails plugin running in Easy Prep" src="https://raw.githubusercontent.com/LukeShawket/easy-prep/main/docs/images/plugins.gif" /></a>
+
+It's also a free workspace for messy CSV, Excel, JSON and Parquet files.<br/>
+Join them with SQL, clean and edit them without code, and export one tidy workbook. Your files stay on your computer.
+
+**[See how a plugin works →](https://github.com/LukeShawket/easy-prep#write-a-plugin)**
 
 <img src="https://img.shields.io/github/repo-size/LukeShawket/easy-prep?style=flat-square&color=blue" alt="Repo Size" />
 <img src="https://img.shields.io/github/languages/top/LukeShawket/easy-prep?style=flat-square&color=yellow" alt="Top Language" />
