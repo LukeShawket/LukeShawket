@@ -3,7 +3,7 @@
 # Hi, Welcome!
 
 ### Current Project
-[![easy-prep](https://img.shields.io/badge/easy--prep-Turn_Python_scripts_into_tools_your_team_can_click-007ACC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LukeShawket/easy-prep)
+[![retlik](https://img.shields.io/badge/retlik-Turn_Python_scripts_into_tools_your_team_can_click-007ACC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LukeShawket/easy-prep)
 
 **Write one small Python class. Easy Prep builds the form, runs it on your data and shows the result.**<br/>
 No interface code: save the file in a folder, and your script is a button in a desktop app.
