@@ -8,8 +8,6 @@
 **Write one small Python class. Easy Prep builds the form, runs it on your data and shows the result.**<br/>
 No interface code: save the file in a folder, and your script is a button in a desktop app.
 
-<a href="https://github.com/LukeShawket/easy-prep#write-a-plugin"><img width="720" alt="A custom Mask Emails plugin running in Easy Prep" src="https://raw.githubusercontent.com/LukeShawket/easy-prep/main/docs/images/plugins.gif" /></a>
-
 It's also a free workspace for messy CSV, Excel, JSON and Parquet files.<br/>
 Join them with SQL, clean and edit them without code, and export one tidy workbook. Your files stay on your computer.
 
